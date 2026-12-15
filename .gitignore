@@ -10,8 +10,6 @@ wheels/
 .venv
 
 # Local config + private data
-.env.local
-.env
 
 # graphify knowledge-graph output (generated)
 graphify-out/
@@ -38,3 +36,4 @@ node_modules/
 
 # OS
 .DS_Store
+config.bat

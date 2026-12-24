@@ -24,8 +24,6 @@ from job_hunt.llm.registry import resolve as resolve_llm
 from job_hunt.logging_config import get_logger
 from job_hunt.storage import repo
 
-import utils.transport
-import utils.session
 logger = get_logger(__name__)
 
 # ---------- auth ----------

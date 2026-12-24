@@ -348,8 +348,6 @@ def cmd_serve_mcp(_: argparse.Namespace) -> int:
     """Start the MCP server over stdio. Use this in your MCP host's config."""
     from job_hunt.mcp_server.server import main as mcp_main
 
-import utils.transport
-import utils.session
     mcp_main()
     return 0
 
